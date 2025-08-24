@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.continer{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+body{
+    background-color: darkblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.box{
+    width: 600px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+}
+.box h2{
+    margin-bottom: 15px;
+}
+input{
+    width: 350px;
+    height: 40px;
+    padding: 10px;
+    font-size: 18px;
+}
+button{
+    padding: 10px 20px;
+ font-size: 16px;
+ background-color: green;
+ color: white;
+}
+ul{
+    margin: 10px;
+    list-style: none;
+    text-align: left;
+}
+li{
+    padding: 10px;
+    border-bottom: 1px solid black;
+}
